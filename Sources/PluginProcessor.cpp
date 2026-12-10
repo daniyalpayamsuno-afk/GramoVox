@@ -57,9 +57,10 @@ gramo::Settings GramoProcessor::currentValues() const noexcept
 
 void GramoProcessor::prepareToPlay(double rate,int)
 {
-    engine.prepare(rate,currentValues(),isBypassed());
+    const auto safeRate=gramo::normaliseSampleRate(rate);
+    engine.prepare(safeRate,currentValues(),isBypassed());
     setLatencySamples(engine.latencySamples());
-    telemetrySampleRate.store(static_cast<float>(rate),std::memory_order_relaxed);
+    telemetrySampleRate.store(safeRate,std::memory_order_relaxed);
     displayBypassed.store(isBypassed(),std::memory_order_relaxed);
 }
 

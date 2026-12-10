@@ -36,6 +36,10 @@ using Settings = std::array<float, count>;
 
 inline constexpr Settings defaults {50, -20, 25, 6, 40, 10, 8, 100};
 inline constexpr Settings reference {72, -35, 48, 9, 65, 22, 15, 100};
+inline float normaliseSampleRate(double rate)
+{
+    return std::isfinite(rate) ? static_cast<float>(std::clamp(rate, 8000.0, 384000.0)) : 48000.0f;
+}
 inline float lerp(float a, float b, float t) { return a + (b - a) * t; }
 
 class Engine
@@ -43,7 +47,7 @@ class Engine
 public:
     void prepare(double rate, const Settings& initial = defaults, bool bypass = false)
     {
-        sampleRate = static_cast<float>(std::clamp(rate, 8000.0, 384000.0));
+        sampleRate = normaliseSampleRate(rate);
         latency = static_cast<int>(std::ceil(sampleRate * .014f));
         delaySize = static_cast<std::size_t>(latency * 2 + 8);
         for (auto& channel : channels)

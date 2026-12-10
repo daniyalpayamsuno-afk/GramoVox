@@ -115,6 +115,34 @@ void checkAudio()
     std::cout<<"RMS at 35 / 900 / 13000 Hz: "<<lows<<" / "<<mid<<" / "<<highs<<"\n";
 }
 
+void checkSampleRateHandling()
+{
+    const auto infinity=std::numeric_limits<double>::infinity();
+    for(const auto rate : {std::numeric_limits<double>::quiet_NaN(),infinity,-infinity})
+    {
+        require(gramo::normaliseSampleRate(rate)==48000.0f,"Invalid sample rate must fall back to 48 kHz");
+        gramo::Engine engine;
+        engine.prepare(rate);
+        require(engine.latencySamples()==672,"Invalid sample rate produced an incorrect latency");
+        for(int i=0;i<=engine.latencySamples();++i)
+        {
+            float left=0,right=0;
+            engine.tick(i==0?.25f:0.0f,i==0?-.25f:0.0f,2,false,left,right);
+            require(std::isfinite(left)&&std::isfinite(right),"Invalid sample rate produced non-finite audio");
+        }
+    }
+
+    gramo::Spectrum::Frame impulse {};
+    impulse[0]=1.0f;
+    for(const auto rate : {std::numeric_limits<float>::quiet_NaN(),
+                           std::numeric_limits<float>::infinity(),
+                           -std::numeric_limits<float>::infinity()})
+        for(const auto value : gramo::Spectrum::measure(impulse,rate))
+            require(std::isfinite(value),"Invalid sample rate produced a non-finite spectrum");
+
+    std::cout<<"Non-finite sample-rate fallback passed\n";
+}
+
 void exportSpectra(const char* destination,const gramo::Settings& settings)
 {
     // Recorded evidence of the engine, excited by a reproducible broadband two-formant source.
@@ -177,6 +205,7 @@ int main(int argc,char** argv)
     try
     {
         checkAudio();
+        checkSampleRateHandling();
         if(argc>=2)
             exportSpectra(argv[1],gramo::reference);
         if(argc>=3)

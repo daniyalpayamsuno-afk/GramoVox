@@ -15,6 +15,7 @@ struct Spectrum
     // Called on the GUI thread or in the offline reference renderer.
     static Curve measure(const Frame& input,float rate)
     {
+        rate = normaliseSampleRate(rate);
         std::array<std::complex<float>,frameSize> spectrum;
         float peak=0.0f;
         for (int i=0;i<frameSize;++i)

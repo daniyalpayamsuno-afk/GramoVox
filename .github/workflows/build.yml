@@ -3,7 +3,7 @@ name: Build GramoVox
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, 'arena/850f359f-gramovox']
     tags: ['v*']
   pull_request:
 
