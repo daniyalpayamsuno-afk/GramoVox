@@ -91,14 +91,17 @@ jobs:
           fi
           info="$(lipo -info "$binary" 2>&1)"
           echo "$info"
-          set +e
-          result="$(lipo -verify_arch arm64 x86_64 "$binary" 2>&1)"
-          status=$?
-          set -e
-          if [ "$status" -ne 0 ]; then
-            echo "::error title=AU is not universal::$info; $result"
-            exit "$status"
-          fi
+          architectures="$(lipo -archs "$binary" 2>&1)"
+          echo "AU executable architectures: $architectures"
+          for required_arch in arm64 x86_64; do
+            case " $architectures " in
+              *" $required_arch "*) ;;
+              *)
+                echo "::error title=AU is not universal::Missing $required_arch; found $architectures"
+                exit 1
+                ;;
+            esac
+          done
       - name: Sign universal Audio Unit
         run: |
           set -euxo pipefail
