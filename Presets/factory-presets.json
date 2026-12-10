@@ -1,0 +1,652 @@
+[
+  {
+    "name": "LOST VOICE 1926",
+    "parameters": {
+      "era": 72,
+      "tone": -35,
+      "grain": 48,
+      "drive": 9,
+      "horn": 65,
+      "surface": 22,
+      "drift": 15,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Ivory Narrator",
+    "parameters": {
+      "era": 46,
+      "tone": -14,
+      "grain": 18,
+      "drive": 5,
+      "horn": 28,
+      "surface": 4,
+      "drift": 3,
+      "mix": 83
+    }
+  },
+  {
+    "name": "Velvet Announcer",
+    "parameters": {
+      "era": 53,
+      "tone": -40,
+      "grain": 24,
+      "drive": 8,
+      "horn": 35,
+      "surface": 3,
+      "drift": 6,
+      "mix": 90
+    }
+  },
+  {
+    "name": "Close Jazz Lead",
+    "parameters": {
+      "era": 45,
+      "tone": 8,
+      "grain": 20,
+      "drive": 7,
+      "horn": 28,
+      "surface": 3,
+      "drift": 4,
+      "mix": 87
+    }
+  },
+  {
+    "name": "After Hours Alto",
+    "parameters": {
+      "era": 57,
+      "tone": -24,
+      "grain": 34,
+      "drive": 8,
+      "horn": 45,
+      "surface": 7,
+      "drift": 7,
+      "mix": 91
+    }
+  },
+  {
+    "name": "Whisper to Wax",
+    "parameters": {
+      "era": 68,
+      "tone": -35,
+      "grain": 31,
+      "drive": 5,
+      "horn": 48,
+      "surface": 9,
+      "drift": 10,
+      "mix": 95
+    }
+  },
+  {
+    "name": "Warm Baritone",
+    "parameters": {
+      "era": 49,
+      "tone": 13,
+      "grain": 16,
+      "drive": 8,
+      "horn": 24,
+      "surface": 3,
+      "drift": 4,
+      "mix": 84
+    }
+  },
+  {
+    "name": "Soft Sibilants",
+    "parameters": {
+      "era": 47,
+      "tone": -42,
+      "grain": 12,
+      "drive": 4,
+      "horn": 18,
+      "surface": 0,
+      "drift": 3,
+      "mix": 73
+    }
+  },
+  {
+    "name": "Stage Left Vocal",
+    "parameters": {
+      "era": 62,
+      "tone": 16,
+      "grain": 27,
+      "drive": 8,
+      "horn": 58,
+      "surface": 8,
+      "drift": 8,
+      "mix": 79
+    }
+  },
+  {
+    "name": "Vocal Double 1928",
+    "parameters": {
+      "era": 68,
+      "tone": 22,
+      "grain": 27,
+      "drive": 10,
+      "horn": 47,
+      "surface": 5,
+      "drift": 15,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Acoustic Booth",
+    "parameters": {
+      "era": 77,
+      "tone": -20,
+      "grain": 42,
+      "drive": 8,
+      "horn": 82,
+      "surface": 12,
+      "drift": 9,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Brass Bell",
+    "parameters": {
+      "era": 81,
+      "tone": 19,
+      "grain": 30,
+      "drive": 7,
+      "horn": 94,
+      "surface": 6,
+      "drift": 8,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Short Horn",
+    "parameters": {
+      "era": 69,
+      "tone": 43,
+      "grain": 34,
+      "drive": 6,
+      "horn": 83,
+      "surface": 4,
+      "drift": 5,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Deep Horn",
+    "parameters": {
+      "era": 83,
+      "tone": -46,
+      "grain": 38,
+      "drive": 10,
+      "horn": 88,
+      "surface": 10,
+      "drift": 11,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Pristine Diaphragm",
+    "parameters": {
+      "era": 71,
+      "tone": 0,
+      "grain": 8,
+      "drive": 2,
+      "horn": 67,
+      "surface": 0,
+      "drift": 0,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Felt Diaphragm",
+    "parameters": {
+      "era": 75,
+      "tone": -53,
+      "grain": 33,
+      "drive": 6,
+      "horn": 62,
+      "surface": 8,
+      "drift": 4,
+      "mix": 94
+    }
+  },
+  {
+    "name": "Horn and Shellac",
+    "parameters": {
+      "era": 87,
+      "tone": -12,
+      "grain": 47,
+      "drive": 11,
+      "horn": 79,
+      "surface": 31,
+      "drift": 14,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Pinched Projection",
+    "parameters": {
+      "era": 89,
+      "tone": 49,
+      "grain": 49,
+      "drive": 9,
+      "horn": 95,
+      "surface": 13,
+      "drift": 5,
+      "mix": 95
+    }
+  },
+  {
+    "name": "A Narrow Room",
+    "parameters": {
+      "era": 91,
+      "tone": -30,
+      "grain": 37,
+      "drive": 6,
+      "horn": 68,
+      "surface": 5,
+      "drift": 12,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Between Takes",
+    "parameters": {
+      "era": 58,
+      "tone": -7,
+      "grain": 19,
+      "drive": 3,
+      "horn": 37,
+      "surface": 16,
+      "drift": 5,
+      "mix": 90
+    }
+  },
+  {
+    "name": "Electrical 1925",
+    "parameters": {
+      "era": 62,
+      "tone": 20,
+      "grain": 26,
+      "drive": 6,
+      "horn": 43,
+      "surface": 9,
+      "drift": 6,
+      "mix": 99
+    }
+  },
+  {
+    "name": "Studio Ribbon",
+    "parameters": {
+      "era": 52,
+      "tone": -8,
+      "grain": 16,
+      "drive": 6,
+      "horn": 21,
+      "surface": 0,
+      "drift": 2,
+      "mix": 95
+    }
+  },
+  {
+    "name": "Street Newsreel",
+    "parameters": {
+      "era": 82,
+      "tone": 36,
+      "grain": 32,
+      "drive": 12,
+      "horn": 49,
+      "surface": 18,
+      "drift": 9,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Night Broadcast",
+    "parameters": {
+      "era": 78,
+      "tone": -34,
+      "grain": 29,
+      "drive": 9,
+      "horn": 51,
+      "surface": 25,
+      "drift": 6,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Shortwave Salute",
+    "parameters": {
+      "era": 91,
+      "tone": 52,
+      "grain": 39,
+      "drive": 12,
+      "horn": 59,
+      "surface": 15,
+      "drift": 15,
+      "mix": 98
+    }
+  },
+  {
+    "name": "News Desk",
+    "parameters": {
+      "era": 65,
+      "tone": 34,
+      "grain": 14,
+      "drive": 8,
+      "horn": 40,
+      "surface": 4,
+      "drift": 1,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Theatre Lobby",
+    "parameters": {
+      "era": 71,
+      "tone": -24,
+      "grain": 22,
+      "drive": 10,
+      "horn": 46,
+      "surface": 16,
+      "drift": 8,
+      "mix": 83
+    }
+  },
+  {
+    "name": "Documentary Insert",
+    "parameters": {
+      "era": 76,
+      "tone": 9,
+      "grain": 34,
+      "drive": 9,
+      "horn": 51,
+      "surface": 21,
+      "drift": 8,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Curtain Call",
+    "parameters": {
+      "era": 56,
+      "tone": 22,
+      "grain": 17,
+      "drive": 7,
+      "horn": 43,
+      "surface": 7,
+      "drift": 10,
+      "mix": 72
+    }
+  },
+  {
+    "name": "Copper Preamplifier",
+    "parameters": {
+      "era": 61,
+      "tone": 6,
+      "grain": 9,
+      "drive": 16,
+      "horn": 31,
+      "surface": 0,
+      "drift": 0,
+      "mix": 82
+    }
+  },
+  {
+    "name": "Shellac Primer",
+    "parameters": {
+      "era": 71,
+      "tone": -12,
+      "grain": 19,
+      "drive": 6,
+      "horn": 37,
+      "surface": 38,
+      "drift": 14,
+      "mix": 97
+    }
+  },
+  {
+    "name": "Worn Pressing",
+    "parameters": {
+      "era": 88,
+      "tone": -23,
+      "grain": 54,
+      "drive": 10,
+      "horn": 66,
+      "surface": 59,
+      "drift": 22,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Dust at Dawn",
+    "parameters": {
+      "era": 76,
+      "tone": -39,
+      "grain": 31,
+      "drive": 6,
+      "horn": 43,
+      "surface": 47,
+      "drift": 18,
+      "mix": 92
+    }
+  },
+  {
+    "name": "Rough Groove",
+    "parameters": {
+      "era": 82,
+      "tone": 18,
+      "grain": 73,
+      "drive": 11,
+      "horn": 51,
+      "surface": 67,
+      "drift": 8,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Sleeve Copy",
+    "parameters": {
+      "era": 66,
+      "tone": -32,
+      "grain": 23,
+      "drive": 5,
+      "horn": 31,
+      "surface": 28,
+      "drift": 12,
+      "mix": 95
+    }
+  },
+  {
+    "name": "Clean 78",
+    "parameters": {
+      "era": 74,
+      "tone": 13,
+      "grain": 12,
+      "drive": 4,
+      "horn": 52,
+      "surface": 4,
+      "drift": 2,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Last Play",
+    "parameters": {
+      "era": 92,
+      "tone": -48,
+      "grain": 66,
+      "drive": 16,
+      "horn": 58,
+      "surface": 71,
+      "drift": 38,
+      "mix": 98
+    }
+  },
+  {
+    "name": "Slow Motor",
+    "parameters": {
+      "era": 72,
+      "tone": -20,
+      "grain": 28,
+      "drive": 7,
+      "horn": 48,
+      "surface": 19,
+      "drift": 71,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Loose Governor",
+    "parameters": {
+      "era": 77,
+      "tone": 11,
+      "grain": 32,
+      "drive": 8,
+      "horn": 50,
+      "surface": 12,
+      "drift": 89,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Parallel Ornament",
+    "parameters": {
+      "era": 78,
+      "tone": 35,
+      "grain": 46,
+      "drive": 12,
+      "horn": 57,
+      "surface": 20,
+      "drift": 32,
+      "mix": 36
+    }
+  },
+  {
+    "name": "Fingerpicked Wax",
+    "parameters": {
+      "era": 61,
+      "tone": 17,
+      "grain": 26,
+      "drive": 5,
+      "horn": 46,
+      "surface": 9,
+      "drift": 8,
+      "mix": 68
+    }
+  },
+  {
+    "name": "Brushed Snare",
+    "parameters": {
+      "era": 57,
+      "tone": 28,
+      "grain": 36,
+      "drive": 8,
+      "horn": 28,
+      "surface": 3,
+      "drift": 4,
+      "mix": 69
+    }
+  },
+  {
+    "name": "Woodwind Booth",
+    "parameters": {
+      "era": 72,
+      "tone": -11,
+      "grain": 32,
+      "drive": 6,
+      "horn": 69,
+      "surface": 11,
+      "drift": 6,
+      "mix": 85
+    }
+  },
+  {
+    "name": "Breakbeat Artifact",
+    "parameters": {
+      "era": 84,
+      "tone": 19,
+      "grain": 59,
+      "drive": 17,
+      "horn": 42,
+      "surface": 33,
+      "drift": 17,
+      "mix": 76
+    }
+  },
+  {
+    "name": "Piano in the Parlour",
+    "parameters": {
+      "era": 66,
+      "tone": -27,
+      "grain": 34,
+      "drive": 7,
+      "horn": 33,
+      "surface": 14,
+      "drift": 29,
+      "mix": 87
+    }
+  },
+  {
+    "name": "Overdriven Etching",
+    "parameters": {
+      "era": 79,
+      "tone": -15,
+      "grain": 47,
+      "drive": 22,
+      "horn": 56,
+      "surface": 16,
+      "drift": 13,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Cracked Film Leader",
+    "parameters": {
+      "era": 96,
+      "tone": 24,
+      "grain": 74,
+      "drive": 18,
+      "horn": 82,
+      "surface": 76,
+      "drift": 58,
+      "mix": 100
+    }
+  },
+  {
+    "name": "Earliest Memory",
+    "parameters": {
+      "era": 92,
+      "tone": -67,
+      "grain": 53,
+      "drive": 9,
+      "horn": 72,
+      "surface": 37,
+      "drift": 40,
+      "mix": 81
+    }
+  },
+  {
+    "name": "Parallel Archive",
+    "parameters": {
+      "era": 83,
+      "tone": -21,
+      "grain": 49,
+      "drive": 13,
+      "horn": 64,
+      "surface": 28,
+      "drift": 18,
+      "mix": 50
+    }
+  },
+  {
+    "name": "Subtle Restoration",
+    "parameters": {
+      "era": 26,
+      "tone": 0,
+      "grain": 7,
+      "drive": 3,
+      "horn": 16,
+      "surface": 0,
+      "drift": 0,
+      "mix": 60
+    }
+  }
+]

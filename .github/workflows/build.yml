@@ -1,0 +1,68 @@
+name: Build GramoVox
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  vst3-windows-x64:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Visual Studio x64
+        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+      - name: Build and verify DSP
+        run: |
+          cmake --build build --config Release --target gramovox-dsp-check --parallel 2
+          ctest --test-dir build -C Release --output-on-failure
+      - name: Build Windows VST3
+        run: cmake --build build --config Release --target GramoVox_VST3 --parallel 2
+      - name: Archive VST3 bundle
+        shell: pwsh
+        run: |
+          $bundle = Get-ChildItem build -Directory -Recurse -Filter GramoVox.vst3 | Select-Object -First 1
+          if (!$bundle -or !(Test-Path (Join-Path $bundle.FullName 'Contents/x86_64-win/GramoVox.vst3'))) {
+              throw 'The Windows x64 VST3 bundle is incomplete.'
+          }
+          tar.exe -a -cf GramoVox-VST3-Windows-x64.zip -C $bundle.Parent.FullName $bundle.Name
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GramoVox-VST3-Windows-x64
+          path: GramoVox-VST3-Windows-x64.zip
+          if-no-files-found: error
+
+  au-macos-universal:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure universal build
+        run: cmake -S . -B build -G Xcode -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64" -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0
+      - name: Build and verify DSP
+        run: |
+          cmake --build build --config Release --target gramovox-dsp-check --parallel 2
+          ctest --test-dir build -C Release --output-on-failure
+      - name: Build universal Audio Unit
+        run: cmake --build build --config Release --target GramoVox_AU --parallel 2
+      - name: Validate AU and archive bundle
+        run: |
+          set -euo pipefail
+          bundle="$(find build -type d -name GramoVox.component -print -quit)"
+          test -n "$bundle"
+          lipo -verify_arch arm64 x86_64 "$bundle/Contents/MacOS/GramoVox"
+          codesign --force --sign - "$bundle"
+          mkdir -p "$HOME/Library/Audio/Plug-Ins/Components"
+          ditto "$bundle" "$HOME/Library/Audio/Plug-Ins/Components/GramoVox.component"
+          auval -v aufx GmVx DaPr
+          ditto -c -k --sequesterRsrc --keepParent "$bundle" GramoVox-AU-macOS-Universal.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GramoVox-AU-macOS-Universal
+          path: GramoVox-AU-macOS-Universal.zip
+          if-no-files-found: error

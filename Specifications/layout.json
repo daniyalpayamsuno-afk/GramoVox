@@ -1,0 +1,810 @@
+{
+  "units": "logical pixels",
+  "canvas": [
+    768,
+    480
+  ],
+  "aspectRatio": 1.6,
+  "sizes": {
+    "minimum": [
+      640,
+      400
+    ],
+    "default": [
+      960,
+      600
+    ],
+    "maximum": [
+      1600,
+      1000
+    ]
+  },
+  "coordinates": "origin at top-left",
+  "components": [
+    {
+      "id": "era",
+      "role": "Primary rotary",
+      "parameterId": "era",
+      "rectangle": [
+        302,
+        243,
+        164,
+        164
+      ],
+      "zIndex": 20,
+      "pivot": [
+        384,
+        325
+      ],
+      "angleRangeDegreesFromTwelve": [
+        -135,
+        135
+      ],
+      "sliderTravel": null,
+      "hitArea": [
+        291,
+        232,
+        186,
+        186
+      ],
+      "labelRect": [
+        345,
+        199,
+        78,
+        35
+      ],
+      "valueRect": [
+        325,
+        422,
+        118,
+        39
+      ],
+      "fontRole": "macro",
+      "colourRole": "oxblood",
+      "assetFilename": "Assets/Runtime/era_cap.png",
+      "layers": {
+        "socket": "Assets/Runtime/era_socket.png",
+        "shadow": "Assets/Runtime/era_shadow.png",
+        "cap": "Assets/Runtime/era_cap.png",
+        "pointer": "Assets/Runtime/era_pointer.png"
+      },
+      "scaling": "uniform",
+      "stateAssets": {
+        "focus": "native ring",
+        "disabled": "ivory wash",
+        "hover": "gold ring",
+        "pressed": "oxblood ring",
+        "automation": "gold pulse"
+      },
+      "interactive": true,
+      "animated": true,
+      "accessibilityLabel": "ERA",
+      "tooltip": "Drag vertically, scroll, or use arrow keys. Double-click to reset.",
+      "default": 50,
+      "valueFormat": "%"
+    },
+    {
+      "id": "tone",
+      "role": "Rotary",
+      "parameterId": "tone",
+      "rectangle": [
+        28,
+        298,
+        66,
+        66
+      ],
+      "zIndex": 20,
+      "pivot": [
+        61,
+        331
+      ],
+      "angleRangeDegreesFromTwelve": [
+        -135,
+        135
+      ],
+      "sliderTravel": null,
+      "hitArea": [
+        17,
+        287,
+        88,
+        88
+      ],
+      "labelRect": [
+        19,
+        257,
+        84,
+        26
+      ],
+      "valueRect": [
+        30,
+        381,
+        62,
+        21
+      ],
+      "fontRole": "parameter",
+      "colourRole": "oxblood",
+      "assetFilename": "Assets/Runtime/standard_cap.png",
+      "layers": {
+        "socket": "Assets/Runtime/standard_socket.png",
+        "shadow": "Assets/Runtime/standard_shadow.png",
+        "cap": "Assets/Runtime/standard_cap.png",
+        "pointer": "Assets/Runtime/standard_pointer.png"
+      },
+      "scaling": "uniform",
+      "stateAssets": {
+        "focus": "native ring",
+        "disabled": "ivory wash",
+        "hover": "gold ring",
+        "pressed": "oxblood ring",
+        "automation": "gold pulse"
+      },
+      "interactive": true,
+      "animated": true,
+      "accessibilityLabel": "TONE",
+      "tooltip": "Drag vertically, scroll, or use arrow keys. Double-click to reset.",
+      "default": -20,
+      "valueFormat": "signed percent"
+    },
+    {
+      "id": "grain",
+      "role": "Rotary",
+      "parameterId": "grain",
+      "rectangle": [
+        115,
+        298,
+        66,
+        66
+      ],
+      "zIndex": 20,
+      "pivot": [
+        148,
+        331
+      ],
+      "angleRangeDegreesFromTwelve": [
+        -135,
+        135
+      ],
+      "sliderTravel": null,
+      "hitArea": [
+        104,
+        287,
+        88,
+        88
+      ],
+      "labelRect": [
+        106,
+        257,
+        84,
+        26
+      ],
+      "valueRect": [
+        118,
+        381,
+        60,
+        21
+      ],
+      "fontRole": "parameter",
+      "colourRole": "oxblood",
+      "assetFilename": "Assets/Runtime/standard_cap.png",
+      "layers": {
+        "socket": "Assets/Runtime/standard_socket.png",
+        "shadow": "Assets/Runtime/standard_shadow.png",
+        "cap": "Assets/Runtime/standard_cap.png",
+        "pointer": "Assets/Runtime/standard_pointer.png"
+      },
+      "scaling": "uniform",
+      "stateAssets": {
+        "focus": "native ring",
+        "disabled": "ivory wash",
+        "hover": "gold ring",
+        "pressed": "oxblood ring",
+        "automation": "gold pulse"
+      },
+      "interactive": true,
+      "animated": true,
+      "accessibilityLabel": "GRAIN",
+      "tooltip": "Drag vertically, scroll, or use arrow keys. Double-click to reset.",
+      "default": 25,
+      "valueFormat": "%"
+    },
+    {
+      "id": "drive",
+      "role": "Rotary",
+      "parameterId": "drive",
+      "rectangle": [
+        203,
+        298,
+        66,
+        66
+      ],
+      "zIndex": 20,
+      "pivot": [
+        236,
+        331
+      ],
+      "angleRangeDegreesFromTwelve": [
+        -135,
+        135
+      ],
+      "sliderTravel": null,
+      "hitArea": [
+        192,
+        287,
+        88,
+        88
+      ],
+      "labelRect": [
+        194,
+        257,
+        84,
+        26
+      ],
+      "valueRect": [
+        205,
+        381,
+        63,
+        21
+      ],
+      "fontRole": "parameter",
+      "colourRole": "oxblood",
+      "assetFilename": "Assets/Runtime/standard_cap.png",
+      "layers": {
+        "socket": "Assets/Runtime/standard_socket.png",
+        "shadow": "Assets/Runtime/standard_shadow.png",
+        "cap": "Assets/Runtime/standard_cap.png",
+        "pointer": "Assets/Runtime/standard_pointer.png"
+      },
+      "scaling": "uniform",
+      "stateAssets": {
+        "focus": "native ring",
+        "disabled": "ivory wash",
+        "hover": "gold ring",
+        "pressed": "oxblood ring",
+        "automation": "gold pulse"
+      },
+      "interactive": true,
+      "animated": true,
+      "accessibilityLabel": "DRIVE",
+      "tooltip": "Drag vertically, scroll, or use arrow keys. Double-click to reset.",
+      "default": 6,
+      "valueFormat": "dB"
+    },
+    {
+      "id": "horn",
+      "role": "Rotary",
+      "parameterId": "horn",
+      "rectangle": [
+        555,
+        241,
+        58,
+        58
+      ],
+      "zIndex": 20,
+      "pivot": [
+        584,
+        270
+      ],
+      "angleRangeDegreesFromTwelve": [
+        -135,
+        135
+      ],
+      "sliderTravel": null,
+      "hitArea": [
+        544,
+        230,
+        80,
+        80
+      ],
+      "labelRect": [
+        544,
+        218,
+        80,
+        20
+      ],
+      "valueRect": [
+        556,
+        303,
+        57,
+        18
+      ],
+      "fontRole": "parameter",
+      "colourRole": "oxblood",
+      "assetFilename": "Assets/Runtime/compact_cap.png",
+      "layers": {
+        "socket": "Assets/Runtime/compact_socket.png",
+        "shadow": "Assets/Runtime/compact_shadow.png",
+        "cap": "Assets/Runtime/compact_cap.png",
+        "pointer": "Assets/Runtime/compact_pointer.png"
+      },
+      "scaling": "uniform",
+      "stateAssets": {
+        "focus": "native ring",
+        "disabled": "ivory wash",
+        "hover": "gold ring",
+        "pressed": "oxblood ring",
+        "automation": "gold pulse"
+      },
+      "interactive": true,
+      "animated": true,
+      "accessibilityLabel": "HORN",
+      "tooltip": "Drag vertically, scroll, or use arrow keys. Double-click to reset.",
+      "default": 40,
+      "valueFormat": "%"
+    },
+    {
+      "id": "surface",
+      "role": "Rotary",
+      "parameterId": "surface",
+      "rectangle": [
+        663,
+        241,
+        58,
+        58
+      ],
+      "zIndex": 20,
+      "pivot": [
+        692,
+        270
+      ],
+      "angleRangeDegreesFromTwelve": [
+        -135,
+        135
+      ],
+      "sliderTravel": null,
+      "hitArea": [
+        652,
+        230,
+        80,
+        80
+      ],
+      "labelRect": [
+        647,
+        218,
+        90,
+        20
+      ],
+      "valueRect": [
+        664,
+        303,
+        57,
+        18
+      ],
+      "fontRole": "parameter",
+      "colourRole": "oxblood",
+      "assetFilename": "Assets/Runtime/compact_cap.png",
+      "layers": {
+        "socket": "Assets/Runtime/compact_socket.png",
+        "shadow": "Assets/Runtime/compact_shadow.png",
+        "cap": "Assets/Runtime/compact_cap.png",
+        "pointer": "Assets/Runtime/compact_pointer.png"
+      },
+      "scaling": "uniform",
+      "stateAssets": {
+        "focus": "native ring",
+        "disabled": "ivory wash",
+        "hover": "gold ring",
+        "pressed": "oxblood ring",
+        "automation": "gold pulse"
+      },
+      "interactive": true,
+      "animated": true,
+      "accessibilityLabel": "SURFACE",
+      "tooltip": "Drag vertically, scroll, or use arrow keys. Double-click to reset.",
+      "default": 10,
+      "valueFormat": "%"
+    },
+    {
+      "id": "drift",
+      "role": "Rotary",
+      "parameterId": "drift",
+      "rectangle": [
+        555,
+        374,
+        58,
+        58
+      ],
+      "zIndex": 20,
+      "pivot": [
+        584,
+        403
+      ],
+      "angleRangeDegreesFromTwelve": [
+        -135,
+        135
+      ],
+      "sliderTravel": null,
+      "hitArea": [
+        544,
+        363,
+        80,
+        80
+      ],
+      "labelRect": [
+        544,
+        350,
+        80,
+        20
+      ],
+      "valueRect": [
+        556,
+        436,
+        57,
+        19
+      ],
+      "fontRole": "parameter",
+      "colourRole": "oxblood",
+      "assetFilename": "Assets/Runtime/compact_cap.png",
+      "layers": {
+        "socket": "Assets/Runtime/compact_socket.png",
+        "shadow": "Assets/Runtime/compact_shadow.png",
+        "cap": "Assets/Runtime/compact_cap.png",
+        "pointer": "Assets/Runtime/compact_pointer.png"
+      },
+      "scaling": "uniform",
+      "stateAssets": {
+        "focus": "native ring",
+        "disabled": "ivory wash",
+        "hover": "gold ring",
+        "pressed": "oxblood ring",
+        "automation": "gold pulse"
+      },
+      "interactive": true,
+      "animated": true,
+      "accessibilityLabel": "DRIFT",
+      "tooltip": "Drag vertically, scroll, or use arrow keys. Double-click to reset.",
+      "default": 8,
+      "valueFormat": "%"
+    },
+    {
+      "id": "mix",
+      "role": "Rotary",
+      "parameterId": "mix",
+      "rectangle": [
+        663,
+        374,
+        58,
+        58
+      ],
+      "zIndex": 20,
+      "pivot": [
+        692,
+        403
+      ],
+      "angleRangeDegreesFromTwelve": [
+        -135,
+        135
+      ],
+      "sliderTravel": null,
+      "hitArea": [
+        652,
+        363,
+        80,
+        80
+      ],
+      "labelRect": [
+        652,
+        350,
+        80,
+        20
+      ],
+      "valueRect": [
+        664,
+        436,
+        57,
+        19
+      ],
+      "fontRole": "parameter",
+      "colourRole": "oxblood",
+      "assetFilename": "Assets/Runtime/compact_cap.png",
+      "layers": {
+        "socket": "Assets/Runtime/compact_socket.png",
+        "shadow": "Assets/Runtime/compact_shadow.png",
+        "cap": "Assets/Runtime/compact_cap.png",
+        "pointer": "Assets/Runtime/compact_pointer.png"
+      },
+      "scaling": "uniform",
+      "stateAssets": {
+        "focus": "native ring",
+        "disabled": "ivory wash",
+        "hover": "gold ring",
+        "pressed": "oxblood ring",
+        "automation": "gold pulse"
+      },
+      "interactive": true,
+      "animated": true,
+      "accessibilityLabel": "MIX",
+      "tooltip": "Drag vertically, scroll, or use arrow keys. Double-click to reset.",
+      "default": 100,
+      "valueFormat": "%"
+    },
+    {
+      "id": "panel",
+      "role": "Ivory Voice faceplate",
+      "parameterId": null,
+      "rectangle": [
+        0,
+        0,
+        768,
+        480
+      ],
+      "zIndex": 0,
+      "pivot": null,
+      "angleRangeDegreesFromTwelve": null,
+      "sliderTravel": null,
+      "hitArea": null,
+      "labelRect": null,
+      "valueRect": null,
+      "fontRole": null,
+      "colourRole": null,
+      "assetFilename": "Assets/Runtime/clean.png",
+      "scaling": "uniform",
+      "stateAssets": {},
+      "interactive": false,
+      "animated": false,
+      "accessibilityLabel": "Ivory Voice faceplate",
+      "tooltip": null,
+      "default": null,
+      "valueFormat": null
+    },
+    {
+      "id": "lockup",
+      "role": "D.A PRODUCTION GramoVox",
+      "parameterId": null,
+      "rectangle": [
+        11,
+        3,
+        369,
+        117
+      ],
+      "zIndex": 3,
+      "pivot": null,
+      "angleRangeDegreesFromTwelve": null,
+      "sliderTravel": null,
+      "hitArea": null,
+      "labelRect": null,
+      "valueRect": null,
+      "fontRole": null,
+      "colourRole": null,
+      "assetFilename": "Assets/Runtime/logo.png",
+      "scaling": "uniform",
+      "stateAssets": {},
+      "interactive": false,
+      "animated": false,
+      "accessibilityLabel": "D.A PRODUCTION GramoVox",
+      "tooltip": null,
+      "default": null,
+      "valueFormat": null
+    },
+    {
+      "id": "spectrum",
+      "role": "Input and output spectra",
+      "parameterId": null,
+      "rectangle": [
+        12,
+        118,
+        744,
+        75
+      ],
+      "zIndex": 6,
+      "pivot": null,
+      "angleRangeDegreesFromTwelve": null,
+      "sliderTravel": null,
+      "hitArea": null,
+      "labelRect": null,
+      "valueRect": null,
+      "fontRole": null,
+      "colourRole": null,
+      "assetFilename": "Assets/Runtime/glass.png",
+      "scaling": "uniform",
+      "stateAssets": {},
+      "interactive": false,
+      "animated": true,
+      "accessibilityLabel": "Input and output spectra",
+      "tooltip": null,
+      "default": null,
+      "valueFormat": null
+    },
+    {
+      "id": "preset-bed",
+      "role": "Preset selector backing",
+      "parameterId": null,
+      "rectangle": [
+        496,
+        40,
+        196,
+        35
+      ],
+      "zIndex": 8,
+      "pivot": null,
+      "angleRangeDegreesFromTwelve": null,
+      "sliderTravel": null,
+      "hitArea": null,
+      "labelRect": null,
+      "valueRect": null,
+      "fontRole": null,
+      "colourRole": null,
+      "assetFilename": "Assets/Runtime/preset.png",
+      "scaling": "uniform",
+      "stateAssets": {},
+      "interactive": false,
+      "animated": false,
+      "accessibilityLabel": "Preset selector backing",
+      "tooltip": null,
+      "default": null,
+      "valueFormat": null
+    },
+    {
+      "id": "previous",
+      "role": "Previous preset",
+      "parameterId": null,
+      "rectangle": [
+        498,
+        41,
+        31,
+        33
+      ],
+      "zIndex": 10,
+      "pivot": null,
+      "angleRangeDegreesFromTwelve": null,
+      "sliderTravel": null,
+      "hitArea": [
+        498,
+        41,
+        31,
+        33
+      ],
+      "labelRect": null,
+      "valueRect": null,
+      "fontRole": "utility",
+      "colourRole": "ivory",
+      "assetFilename": null,
+      "scaling": "uniform",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "Previous preset",
+      "tooltip": "Previous preset",
+      "default": null,
+      "valueFormat": null
+    },
+    {
+      "id": "preset-name",
+      "role": "Choose preset",
+      "parameterId": null,
+      "rectangle": [
+        529,
+        41,
+        120,
+        33
+      ],
+      "zIndex": 10,
+      "pivot": null,
+      "angleRangeDegreesFromTwelve": null,
+      "sliderTravel": null,
+      "hitArea": [
+        529,
+        41,
+        120,
+        33
+      ],
+      "labelRect": null,
+      "valueRect": null,
+      "fontRole": "utility",
+      "colourRole": "ivory",
+      "assetFilename": null,
+      "scaling": "uniform",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "Choose preset",
+      "tooltip": "Choose preset",
+      "default": null,
+      "valueFormat": null
+    },
+    {
+      "id": "next",
+      "role": "Next preset",
+      "parameterId": null,
+      "rectangle": [
+        649,
+        41,
+        18,
+        33
+      ],
+      "zIndex": 10,
+      "pivot": null,
+      "angleRangeDegreesFromTwelve": null,
+      "sliderTravel": null,
+      "hitArea": [
+        649,
+        41,
+        18,
+        33
+      ],
+      "labelRect": null,
+      "valueRect": null,
+      "fontRole": "utility",
+      "colourRole": "ivory",
+      "assetFilename": null,
+      "scaling": "uniform",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "Next preset",
+      "tooltip": "Next preset",
+      "default": null,
+      "valueFormat": null
+    },
+    {
+      "id": "dropdown",
+      "role": "Open presets",
+      "parameterId": null,
+      "rectangle": [
+        667,
+        41,
+        23,
+        33
+      ],
+      "zIndex": 10,
+      "pivot": null,
+      "angleRangeDegreesFromTwelve": null,
+      "sliderTravel": null,
+      "hitArea": [
+        667,
+        41,
+        23,
+        33
+      ],
+      "labelRect": null,
+      "valueRect": null,
+      "fontRole": "utility",
+      "colourRole": "ivory",
+      "assetFilename": null,
+      "scaling": "uniform",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "Open presets",
+      "tooltip": "Open presets",
+      "default": null,
+      "valueFormat": null
+    },
+    {
+      "id": "bypass",
+      "role": "Bypass",
+      "parameterId": "bypass",
+      "rectangle": [
+        699,
+        33,
+        56,
+        44
+      ],
+      "zIndex": 10,
+      "pivot": null,
+      "angleRangeDegreesFromTwelve": null,
+      "sliderTravel": null,
+      "hitArea": [
+        699,
+        33,
+        56,
+        44
+      ],
+      "labelRect": null,
+      "valueRect": null,
+      "fontRole": "utility",
+      "colourRole": "ivory",
+      "assetFilename": "Assets/Runtime/off.png",
+      "scaling": "uniform",
+      "stateAssets": {
+        "off": "Assets/Runtime/off.png",
+        "on": "Assets/Runtime/on.png"
+      },
+      "interactive": true,
+      "animated": true,
+      "accessibilityLabel": "Bypass",
+      "tooltip": "Bypass",
+      "default": false,
+      "valueFormat": "ON / OFF"
+    }
+  ]
+}

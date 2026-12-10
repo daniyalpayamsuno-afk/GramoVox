@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "name": "dry input",
+      "type": "float32 mono arithmetic average",
+      "expectedRange": "nominal -1..1, accepts host headroom",
+      "destination": "ivory spectrum",
+      "updateFrequency": "sample rate, displayed at 30 Hz"
+    },
+    {
+      "name": "output after latency aligned mix",
+      "type": "float32 mono arithmetic average",
+      "expectedRange": "nominal -1..1",
+      "destination": "gold spectrum",
+      "updateFrequency": "sample rate, displayed at 30 Hz"
+    }
+  ],
+  "fft": {
+    "size": 2048,
+    "window": "Hann",
+    "bins": 152,
+    "frequenciesHz": "55..min(16000, Fs*0.44)",
+    "displayNormalization": "fixed decibel scale, clamp to 0..1",
+    "processingThread": "GUI"
+  },
+  "smoothing": {
+    "risePerUiTick": 0.57,
+    "fallPerUiTick": 0.2
+  },
+  "idle": "both traces decay and disappear",
+  "bypass": "zeros enter capture and visible traces fade",
+  "audioThreadSafety": "preallocated 8192-frame SPSC with release/acquire atomic sequence indices and dropped frames when full; no allocation or lock in callback",
+  "exampleReference": "QA/preview-spectra.json, measured with the included reproducible DSP verification program"
+}

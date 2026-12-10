@@ -1,0 +1,150 @@
+{
+  "palette": {
+    "ivory": "#FFF0CB",
+    "paper": "#F9D89D",
+    "ink": "#481710",
+    "oxblood": "#781B12",
+    "ochre": "#FBB541",
+    "sienna": "#CC4920",
+    "glass": "#27120B",
+    "traceInput": "#FFEDC5",
+    "traceOutput": "#FFAC28"
+  },
+  "typography": {
+    "product": {
+      "font": "Fraunces Italic variable",
+      "role": "independently composed and outlined by raster alpha",
+      "nominalSize": 119,
+      "weight": 900,
+      "alignment": "left",
+      "letterSpacing": "optical pair positioning",
+      "lineHeight": 119,
+      "fallback": "bundled alpha lockup"
+    },
+    "brand": {
+      "font": "Source Sans 3 Black Italic",
+      "size": 16,
+      "alignment": "left",
+      "letterSpacing": 0,
+      "lineHeight": 16
+    },
+    "parameter": {
+      "font": "Source Sans 3 Bold",
+      "size": [
+        15,
+        17
+      ],
+      "alignment": "center",
+      "letterSpacing": 0,
+      "lineHeight": 20,
+      "fallback": "JUCE system sans"
+    },
+    "macro": {
+      "font": "Source Sans 3 Bold",
+      "size": 32,
+      "weight": 700,
+      "lineHeight": 35,
+      "align": "center"
+    },
+    "values": {
+      "font": "Source Sans 3 Bold",
+      "size": [
+        17,
+        32
+      ],
+      "weight": 700,
+      "lineHeight": [
+        19,
+        39
+      ],
+      "alignment": "center"
+    },
+    "utility": {
+      "font": "Source Sans 3 Bold",
+      "size": [
+        10.8,
+        15
+      ],
+      "lineHeight": [
+        15,
+        27
+      ],
+      "alignment": "center"
+    }
+  },
+  "spacing": [
+    2,
+    4,
+    6,
+    8,
+    11,
+    16,
+    24,
+    32
+  ],
+  "radii": {
+    "editor": 14,
+    "section": 12,
+    "screen": 15,
+    "value": 5,
+    "macroValue": 19
+  },
+  "strokes": {
+    "section": 1.2,
+    "focus": 1.4,
+    "dialTick": 1.25,
+    "pointerAccent": 0.6
+  },
+  "contactShadow": {
+    "offset": [
+      -1.2,
+      2.8
+    ],
+    "color": "#321506",
+    "material": "independent alpha layer"
+  },
+  "metallicHighlight": {
+    "recipe": "fixed directional light and radial brushed microtexture",
+    "motion": "pointer only"
+  },
+  "glow": {
+    "displayStrokeLayers": [
+      8,
+      5,
+      3
+    ],
+    "opacityPerLayer": 0.055,
+    "foreground": [
+      1.45,
+      1.2
+    ]
+  },
+  "opacity": {
+    "disabled": 0.35,
+    "hover": 0.19,
+    "pressed": 0.28,
+    "controlAutomation": 0.72
+  },
+  "surfaceTexture": {
+    "paper": "multiscale pigment noise, zero texture movement",
+    "knobs": "fixed satin machining"
+  },
+  "animation": {
+    "fpsMax": 30,
+    "controlAutomationPulseMs": 180,
+    "traceVerticalAmplitudeLogicalPx": 63,
+    "idle": "audio stops and traces decay",
+    "bypass": "traces decay, ON button"
+  },
+  "display": {
+    "type": "two input/output log-frequency band traces",
+    "historicalUnits": "none",
+    "separateFromStaticArt": true
+  },
+  "interaction": {
+    "rotary": "vertical drag, wheel, arrow keys, Home and End; double-click default",
+    "focus": "outline",
+    "automation": "short ring, source is parameter change",
+    "save": "preset menu only"
+  }
+}

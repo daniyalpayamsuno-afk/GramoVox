@@ -1,0 +1,2 @@
+Dry null, aligned bypass, mono/stereo extremes, bandwidth, Tone, Horn, surface, 50 presets and FFT FIFO passed
+RMS at 35 / 900 / 13000 Hz: 0.00330128 / 0.231135 / 0.0102104

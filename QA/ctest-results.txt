@@ -1,0 +1,7 @@
+Test project C:/Users/K_R/Documents/Codex/2026-12-10/files-pasted-by-the-user-d-2/work/toolchain/dsp-build
+    Start 1: gramo-dsp-smoke
+1/1 Test #1: gramo-dsp-smoke ..................   Passed    0.39 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.40 sec

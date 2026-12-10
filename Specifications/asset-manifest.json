@@ -1,0 +1,1749 @@
+{
+  "assets": [
+    {
+      "filename": "Assets/Backgrounds/gramovox-bg-panel-clean@3x.png",
+      "role": "Clean panel",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "pixelSize": [
+        2304,
+        1440
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": false,
+      "component": "gramovox-bg-panel-clean",
+      "sha256": "dc550e30c882483b67c2918207e772f4483071655cdf9531585b6528f1a19ccd",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Backgrounds/gramovox-bg-panel-clean@5x.png",
+      "role": "Clean panel",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "pixelSize": [
+        3840,
+        2400
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": false,
+      "component": "gramovox-bg-panel-clean",
+      "sha256": "fdac53df20a8bda3eac7579bbebb02914ce4ca764da3212908a24a2b30931e9c",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Branding/gramovox-logo-brand@3x.png",
+      "role": "Wordmark",
+      "format": "png",
+      "logicalSize": [
+        142,
+        15
+      ],
+      "pixelSize": [
+        426,
+        45
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "gramovox-logo-brand",
+      "sha256": "d6f6a2bf34bbc24dc1305a5cbc56991f0bd952f830e1eadd7b1f864c2820866a",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Branding/gramovox-logo-brand@5x.png",
+      "role": "Wordmark",
+      "format": "png",
+      "logicalSize": [
+        142,
+        15
+      ],
+      "pixelSize": [
+        710,
+        75
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "gramovox-logo-brand",
+      "sha256": "5bdea83115739cf17ad3708dc577b6e9e739165570a6ef1c4afadbf128bb4d33",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Branding/gramovox-logo-lockup@3x.png",
+      "role": "Wordmark",
+      "format": "png",
+      "logicalSize": [
+        369,
+        117
+      ],
+      "pixelSize": [
+        1107,
+        351
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "gramovox-logo-lockup",
+      "sha256": "761175fff60b019259f1f1663029e2290d0254fbfbde7ec415fdd63abe8d56b9",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Branding/gramovox-logo-lockup@5x.png",
+      "role": "Wordmark",
+      "format": "png",
+      "logicalSize": [
+        369,
+        117
+      ],
+      "pixelSize": [
+        1845,
+        585
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "gramovox-logo-lockup",
+      "sha256": "149c41b91bfb7df26c008122dc03fd59f9818f7ec9b24beeb9bbd1df8db49527",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Branding/gramovox-logo-product@3x.png",
+      "role": "Wordmark",
+      "format": "png",
+      "logicalSize": [
+        369,
+        117
+      ],
+      "pixelSize": [
+        1107,
+        351
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "gramovox-logo-product",
+      "sha256": "b09d595332e445d2d475a8c94558e8c38b6218f23f426e9d6d8558d551c1ae91",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Branding/gramovox-logo-product@5x.png",
+      "role": "Wordmark",
+      "format": "png",
+      "logicalSize": [
+        369,
+        117
+      ],
+      "pixelSize": [
+        1845,
+        585
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "gramovox-logo-product",
+      "sha256": "14eb197bad3a12042c1ab2def4dff5b034e8d451bb87a30862924c8821b35d96",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Buttons/gramovox-bypass-off@3x.png",
+      "role": "Button state material",
+      "format": "png",
+      "logicalSize": [
+        46,
+        20
+      ],
+      "pixelSize": [
+        138,
+        60
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "gramovox-bypass-off",
+      "sha256": "24d142156a89aed7fd5b98095814d1037487efdf31b6cad55cc0d1313d436de5",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Buttons/gramovox-bypass-off@5x.png",
+      "role": "Button state material",
+      "format": "png",
+      "logicalSize": [
+        46,
+        20
+      ],
+      "pixelSize": [
+        230,
+        100
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "gramovox-bypass-off",
+      "sha256": "3ff813f7a719560209b0383695df24ce41b56c240cd30454f256dd1dc4b311ba",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Buttons/gramovox-bypass-on@3x.png",
+      "role": "Button state material",
+      "format": "png",
+      "logicalSize": [
+        46,
+        20
+      ],
+      "pixelSize": [
+        138,
+        60
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "gramovox-bypass-on",
+      "sha256": "09eaeff9d49f7bf36b65812d8742d8e96f9d77b5665a0be09f1b2bb74eb518bb",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Buttons/gramovox-bypass-on@5x.png",
+      "role": "Button state material",
+      "format": "png",
+      "logicalSize": [
+        46,
+        20
+      ],
+      "pixelSize": [
+        230,
+        100
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "gramovox-bypass-on",
+      "sha256": "56fad51f742aab707780fca7c9c23873cd857a9a5b6831d75c6921bc420b00e3",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Buttons/gramovox-preset-bed@3x.png",
+      "role": "Button state material",
+      "format": "png",
+      "logicalSize": [
+        196,
+        35
+      ],
+      "pixelSize": [
+        588,
+        105
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "gramovox-preset-bed",
+      "sha256": "7d4713b7a88036f7cd066a263721572e495c806f1e6382eef94cee6a1559e974",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Buttons/gramovox-preset-bed@5x.png",
+      "role": "Button state material",
+      "format": "png",
+      "logicalSize": [
+        196,
+        35
+      ],
+      "pixelSize": [
+        980,
+        175
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "gramovox-preset-bed",
+      "sha256": "3b152fe5fd4350d486c1badb0d10611107e6332592886ac43e4de944fc9d8d41",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-compact-cap@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        222,
+        222
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "compact-cap",
+      "sha256": "2b47631519cdf1b73a68ede3fc1017157c3d694e1b5bd580ca9d394a221bf63a",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 21,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-compact-cap@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        370,
+        370
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "compact-cap",
+      "sha256": "b372e6b461e1b461004da8175fbdae85826a8e0bf58b26521af45e04b8a01b07",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 21,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-compact-pointer@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        222,
+        222
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "compact-pointer",
+      "sha256": "8178762d202cb8f96887c8475d7cd553eacea604cb558c3b304b7f6b7d46ad9e",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 22,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-compact-pointer@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        370,
+        370
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "compact-pointer",
+      "sha256": "f50a5374574f8024b0b4c1c566027ff6e30f5e40b383bc534aa8ebff3ed11879",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 22,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-compact-shadow@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        222,
+        222
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "compact-shadow",
+      "sha256": "7777191e2a6a78f1fa6daa005894196eb10e11bae88dd2a41c10aa818f47f5b4",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 20,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-compact-shadow@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        370,
+        370
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "compact-shadow",
+      "sha256": "16b06fcb73fb93f7055fc812789e0373632cc52a5d74b468df62fb15aada02b0",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 20,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-compact-socket@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        222,
+        222
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "compact-socket",
+      "sha256": "ee7b28b9934e64bdab29d71857374a5c4ed2a1850e1cd70f71214a9a1b64f5fd",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 19,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-compact-socket@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        370,
+        370
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "compact-socket",
+      "sha256": "dec9747b936eb543eeed0a6a924146a83b036f4c68370c137a2da6c21ea6b96c",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 19,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-era-cap@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        540,
+        540
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "era-cap",
+      "sha256": "229542779c99b77f92236e2f38c6de057854f8aaae75d0cb26f10ae3cc2bfd35",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 21,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-era-cap@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        900,
+        900
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "era-cap",
+      "sha256": "ddd1001638598a0762f94bb076388ce604b4ac1248c033926d231215550c2c25",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 21,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-era-pointer@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        540,
+        540
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "era-pointer",
+      "sha256": "9b5497ffd9ee2e7f8e7d9bae0aa7a98d72cc69430e868000dedf8c132a96dbf0",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 22,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-era-pointer@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        900,
+        900
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "era-pointer",
+      "sha256": "97ee8d8cf7f859a7e364185c431d2ff4f2f959ec35a89f5c38eb3cd119888887",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 22,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-era-shadow@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        540,
+        540
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "era-shadow",
+      "sha256": "9692351210f0343e545d61ab2e522fa3577aaef680e77109ecbe4c54e7062d01",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 20,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-era-shadow@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        900,
+        900
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "era-shadow",
+      "sha256": "b8b6e0ec64935ad79e89d5ee636893a9e693b415e17f95aef91095249730a1c1",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 20,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-era-socket@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        540,
+        540
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "era-socket",
+      "sha256": "ff1298822c916639860397d8845f81f9ce63498a53e6acff5c5de15cced36221",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 19,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-era-socket@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        900,
+        900
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "era-socket",
+      "sha256": "9458828f958ac18ae986fd0cd8432508c868a92ec7b96508381c0d63773c6455",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 19,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-standard-cap@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        246,
+        246
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "standard-cap",
+      "sha256": "676b5b9e79b1f6e72ae46616ec1cc88a6d8dd2c4665fcd3f4a1c1ce0ce9389ec",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 21,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-standard-cap@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        410,
+        410
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "standard-cap",
+      "sha256": "4d82daddbdc0ab201092d6d76abea9ea297e4310a8b16bc25975cd3f95e1f87c",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 21,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-standard-pointer@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        246,
+        246
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "standard-pointer",
+      "sha256": "2b57d9638705951915438728c5dd2b1b2deedf8b67e332c6c701db056bddd091",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 22,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-standard-pointer@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        410,
+        410
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "standard-pointer",
+      "sha256": "9337a7ba0746815faed0999bd628df5385c04aedf69a94ab8547ef906c9443ec",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 22,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-standard-shadow@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        246,
+        246
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "standard-shadow",
+      "sha256": "17e01c2db8a5ebe43506149ece2b0e5bbe4088741910a2e95728fd6c11ae856e",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 20,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-standard-shadow@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        410,
+        410
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "standard-shadow",
+      "sha256": "cc623b7a2ee24507f25162f11794909249bb5fa47aa3220e2be33ed653742442",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 20,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-standard-socket@3x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        246,
+        246
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "standard-socket",
+      "sha256": "5fb90eedd49e4f6e65b85e2504aaaf3abebf36445016276567a3b83a21f74a7d",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 19,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Controls/gramovox-control-standard-socket@5x.png",
+      "role": "Dial layer",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        410,
+        410
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "standard-socket",
+      "sha256": "da59462330a1712148c0ba8b1d2dde481b7251053e495a196f43f2952e4ef3a9",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 19,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Displays/gramovox-display-glass@3x.png",
+      "role": "Spectrum glazing",
+      "format": "png",
+      "logicalSize": [
+        744,
+        75
+      ],
+      "pixelSize": [
+        2232,
+        225
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "gramovox-display-glass",
+      "sha256": "4158e2c167498beeeabf9d93cccfc31435f2e82c5b9fb1e1183dc58675f44807",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Displays/gramovox-display-glass@5x.png",
+      "role": "Spectrum glazing",
+      "format": "png",
+      "logicalSize": [
+        744,
+        75
+      ],
+      "pixelSize": [
+        3720,
+        375
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "gramovox-display-glass",
+      "sha256": "dd7ca62d6190f63622c398aa3a520160bd8378fcaa765090a74a256d79385a04",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Displays/gramovox-display-spectrum-mask@3x.png",
+      "role": "Spectrum glazing",
+      "format": "png",
+      "logicalSize": [
+        744,
+        75
+      ],
+      "pixelSize": [
+        2232,
+        225
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "gramovox-display-spectrum-mask",
+      "sha256": "3d5656014a006a3225fc3eed9eb48ffa1afabb77d5e6cae3a715a1313fb78841",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Displays/gramovox-display-spectrum-mask@5x.png",
+      "role": "Spectrum glazing",
+      "format": "png",
+      "logicalSize": [
+        744,
+        75
+      ],
+      "pixelSize": [
+        3720,
+        375
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "gramovox-display-spectrum-mask",
+      "sha256": "195dc108b98678ad6f060dd311c7d0c87e55219ac25accf362f21bf609c01171",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Fonts/fraunces-italic.ttf",
+      "role": "Bundled type or license",
+      "format": "ttf",
+      "logicalSize": null,
+      "pixelSize": null,
+      "scaleFactor": null,
+      "alphaRequired": false,
+      "component": "fraunces-italic.ttf",
+      "sha256": "b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Open Font License typography",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Fonts/fraunces-ofl.txt",
+      "role": "Bundled type or license",
+      "format": "txt",
+      "logicalSize": null,
+      "pixelSize": null,
+      "scaleFactor": null,
+      "alphaRequired": false,
+      "component": "fraunces-ofl.txt",
+      "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Open Font License typography",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Fonts/source-sans-3-black-italic.ttf",
+      "role": "Bundled type or license",
+      "format": "ttf",
+      "logicalSize": null,
+      "pixelSize": null,
+      "scaleFactor": null,
+      "alphaRequired": false,
+      "component": "source-sans-3-black-italic.ttf",
+      "sha256": "ab2a57c339ff7beea3456c8857301cd121448aa9302151dae40a37ec435fc55e",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Open Font License typography",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Fonts/source-sans-3-bold.ttf",
+      "role": "Bundled type or license",
+      "format": "ttf",
+      "logicalSize": null,
+      "pixelSize": null,
+      "scaleFactor": null,
+      "alphaRequired": false,
+      "component": "source-sans-3-bold.ttf",
+      "sha256": "9214b9d95e4231c609802815c2646c98174e2102d0d37f88978a7f8e71006e6a",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Open Font License typography",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Fonts/source-sans-3-ofl.txt",
+      "role": "Bundled type or license",
+      "format": "txt",
+      "logicalSize": null,
+      "pixelSize": null,
+      "scaleFactor": null,
+      "alphaRequired": false,
+      "component": "source-sans-3-ofl.txt",
+      "sha256": "56af9b9c6715597e458284a474dc118a50a4150e9d547c70f7b4a33c3e6a9328",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Open Font License typography",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "SIL OFL 1.1; see Assets/Fonts for corresponding license"
+    },
+    {
+      "filename": "Assets/Icons/gramovox-icon-preset-dropdown.svg",
+      "role": "Workflow icon",
+      "format": "svg",
+      "logicalSize": [
+        20,
+        20
+      ],
+      "pixelSize": null,
+      "scaleFactor": null,
+      "alphaRequired": false,
+      "component": "gramovox-icon-preset-dropdown.svg",
+      "sha256": "457a390835eb1a2cc57dc20c1efa300d1e4b81f7988085f9c79efcec2531535e",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Icons/gramovox-icon-preset-next.svg",
+      "role": "Workflow icon",
+      "format": "svg",
+      "logicalSize": [
+        20,
+        20
+      ],
+      "pixelSize": null,
+      "scaleFactor": null,
+      "alphaRequired": false,
+      "component": "gramovox-icon-preset-next.svg",
+      "sha256": "d841946b0983d70795be749039b040a15d000238a79ae6b0dce5ae161b751a6f",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Icons/gramovox-icon-preset-previous.svg",
+      "role": "Workflow icon",
+      "format": "svg",
+      "logicalSize": [
+        20,
+        20
+      ],
+      "pixelSize": null,
+      "scaleFactor": null,
+      "alphaRequired": false,
+      "component": "gramovox-icon-preset-previous.svg",
+      "sha256": "e1c49fb55c891eb549cdb106af5e3c15e1389f1247b60cd2c59a5b0410816a8c",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Icons/gramovox-icon-preset-save.svg",
+      "role": "Workflow icon",
+      "format": "svg",
+      "logicalSize": [
+        20,
+        20
+      ],
+      "pixelSize": null,
+      "scaleFactor": null,
+      "alphaRequired": false,
+      "component": "gramovox-icon-preset-save.svg",
+      "sha256": "68724125349207d4dfde3a8c0a3edf67a3e4ee3ccb5caa8c2caf9cc058bb5720",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Materials/gramovox-material-ivory-paper@3x.png",
+      "role": "Original material layer",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "pixelSize": [
+        2304,
+        1440
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": false,
+      "component": "gramovox-material-ivory-paper",
+      "sha256": "413044ca2599c51a27f8cc3b900beceab5dd7eda12a0896d777a39f9706da536",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Materials/gramovox-material-ivory-paper@5x.png",
+      "role": "Original material layer",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "pixelSize": [
+        3840,
+        2400
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": false,
+      "component": "gramovox-material-ivory-paper",
+      "sha256": "b096f0fd8bd481dc921370b944c36489c70e2136eeaf626d761ff057e9307f22",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Materials/gramovox-printed-horn-and-bands@3x.png",
+      "role": "Original material layer",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "pixelSize": [
+        2304,
+        1440
+      ],
+      "scaleFactor": 3,
+      "alphaRequired": true,
+      "component": "gramovox-printed-horn-and-bands",
+      "sha256": "30637c6d88106eb7baf9f78d21b9a28115810ac767f52645244f041dca29d6c4",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Materials/gramovox-printed-horn-and-bands@5x.png",
+      "role": "Original material layer",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "pixelSize": [
+        3840,
+        2400
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "gramovox-printed-horn-and-bands",
+      "sha256": "5709ddf8841cb8988f460b9c6cca2d8e1f66b097b430f3148ffecdf0435fe336",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Editable production source/export",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/clean.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "pixelSize": [
+        3840,
+        2400
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": false,
+      "component": "clean.png",
+      "sha256": "fdac53df20a8bda3eac7579bbebb02914ce4ca764da3212908a24a2b30931e9c",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/compact_cap.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        370,
+        370
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "compact-cap.png",
+      "sha256": "b372e6b461e1b461004da8175fbdae85826a8e0bf58b26521af45e04b8a01b07",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 21,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/compact_pointer.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        370,
+        370
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "compact-pointer.png",
+      "sha256": "f50a5374574f8024b0b4c1c566027ff6e30f5e40b383bc534aa8ebff3ed11879",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 22,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/compact_shadow.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        370,
+        370
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "compact-shadow.png",
+      "sha256": "16b06fcb73fb93f7055fc812789e0373632cc52a5d74b468df62fb15aada02b0",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 20,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/compact_socket.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        74,
+        74
+      ],
+      "pixelSize": [
+        370,
+        370
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "compact-socket.png",
+      "sha256": "dec9747b936eb543eeed0a6a924146a83b036f4c68370c137a2da6c21ea6b96c",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        37.0,
+        37.0
+      ],
+      "zIndex": 19,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/era_cap.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        900,
+        900
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "era-cap.png",
+      "sha256": "ddd1001638598a0762f94bb076388ce604b4ac1248c033926d231215550c2c25",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 21,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/era_pointer.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        900,
+        900
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "era-pointer.png",
+      "sha256": "97ee8d8cf7f859a7e364185c431d2ff4f2f959ec35a89f5c38eb3cd119888887",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 22,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/era_shadow.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        900,
+        900
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "era-shadow.png",
+      "sha256": "b8b6e0ec64935ad79e89d5ee636893a9e693b415e17f95aef91095249730a1c1",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 20,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/era_socket.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        180,
+        180
+      ],
+      "pixelSize": [
+        900,
+        900
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "era-socket.png",
+      "sha256": "9458828f958ac18ae986fd0cd8432508c868a92ec7b96508381c0d63773c6455",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        90.0,
+        90.0
+      ],
+      "zIndex": 19,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/glass.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        744,
+        75
+      ],
+      "pixelSize": [
+        3720,
+        375
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "glass.png",
+      "sha256": "dd7ca62d6190f63622c398aa3a520160bd8378fcaa765090a74a256d79385a04",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/logo.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        369,
+        117
+      ],
+      "pixelSize": [
+        1845,
+        585
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "logo.png",
+      "sha256": "149c41b91bfb7df26c008122dc03fd59f9818f7ec9b24beeb9bbd1df8db49527",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/off.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        46,
+        20
+      ],
+      "pixelSize": [
+        230,
+        100
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "off.png",
+      "sha256": "3ff813f7a719560209b0383695df24ce41b56c240cd30454f256dd1dc4b311ba",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/on.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        46,
+        20
+      ],
+      "pixelSize": [
+        230,
+        100
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "on.png",
+      "sha256": "56fad51f742aab707780fca7c9c23873cd857a9a5b6831d75c6921bc420b00e3",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/preset.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        196,
+        35
+      ],
+      "pixelSize": [
+        980,
+        175
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "preset.png",
+      "sha256": "3b152fe5fd4350d486c1badb0d10611107e6332592886ac43e4de944fc9d8d41",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": null,
+      "zIndex": 0,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/standard_cap.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        410,
+        410
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "standard-cap.png",
+      "sha256": "4d82daddbdc0ab201092d6d76abea9ea297e4310a8b16bc25975cd3f95e1f87c",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 21,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/standard_pointer.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        410,
+        410
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "standard-pointer.png",
+      "sha256": "9337a7ba0746815faed0999bd628df5385c04aedf69a94ab8547ef906c9443ec",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 22,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/standard_shadow.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        410,
+        410
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "standard-shadow.png",
+      "sha256": "cc623b7a2ee24507f25162f11794909249bb5fa47aa3220e2be33ed653742442",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 20,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    },
+    {
+      "filename": "Assets/Runtime/standard_socket.png",
+      "role": "Embedded production art",
+      "format": "png",
+      "logicalSize": [
+        82,
+        82
+      ],
+      "pixelSize": [
+        410,
+        410
+      ],
+      "scaleFactor": 5,
+      "alphaRequired": true,
+      "component": "standard-socket.png",
+      "sha256": "da59462330a1712148c0ba8b1d2dde481b7251053e495a196f43f2952e4ef3a9",
+      "sourceReference": "References/Approved/gramovox-ivory-voice-original.png",
+      "material": "Original procedural Ivory Voice artwork",
+      "pivot": [
+        41.0,
+        41.0
+      ],
+      "zIndex": 19,
+      "implementation": "Embedded by CMake",
+      "license": "Original D.A PRODUCTION project artwork"
+    }
+  ]
+}

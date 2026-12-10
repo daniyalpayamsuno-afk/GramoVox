@@ -1,0 +1,3 @@
+Compiled Sources/PluginProcessor.cpp against JUCE 8.0.12 headers
+Compiled Sources/PluginEditor.cpp against JUCE 8.0.12 headers
+Compiled Tools/NativePreview.cpp against JUCE 8.0.12 headers
