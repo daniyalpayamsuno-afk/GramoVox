@@ -50,16 +50,55 @@ jobs:
           ctest --test-dir build -C Release --output-on-failure
       - name: Build universal Audio Unit
         run: cmake --build build --config Release --target GramoVox_AU --parallel 2
-      - name: Locate universal Audio Unit
+      - name: Locate AU bundle
         run: |
-          set -euxo pipefail
-          bundle="$(find build -type d -name GramoVox.component -print -quit)"
-          test -n "$bundle"
+          set -euo pipefail
+          find build -name '*GramoVox*' -print
+          bundle="$(find build -name GramoVox.component -print -quit)"
+          if [ -z "$bundle" ]; then
+            products="$(find build -maxdepth 10 -print | grep -E 'GramoVox|component|/AU' | tail -n 40 | tr '\n' ';' || true)"
+            echo "::error title=AU bundle not found::$products"
+            exit 1
+          fi
           echo "GRAMOVOX_AU_BUNDLE=$bundle" >> "$GITHUB_ENV"
-          test -f "$bundle/Contents/MacOS/GramoVox"
-          plutil -lint "$bundle/Contents/Info.plist"
-          lipo -info "$bundle/Contents/MacOS/GramoVox"
-          lipo -verify_arch arm64 x86_64 "$bundle/Contents/MacOS/GramoVox"
+          echo "Located AU bundle: $bundle"
+      - name: Check AU Info.plist
+        run: |
+          set -euo pipefail
+          plist="$GRAMOVOX_AU_BUNDLE/Contents/Info.plist"
+          if [ ! -f "$plist" ]; then
+            contents="$(find "$GRAMOVOX_AU_BUNDLE" -maxdepth 4 -print | tr '\n' ';')"
+            echo "::error title=AU Info.plist missing::$contents"
+            exit 1
+          fi
+          set +e
+          result="$(plutil -lint "$plist" 2>&1)"
+          status=$?
+          set -e
+          if [ "$status" -ne 0 ]; then
+            echo "::error title=AU Info.plist invalid::$result"
+            exit "$status"
+          fi
+          echo "$result"
+      - name: Check AU executable architectures
+        run: |
+          set -euo pipefail
+          binary="$GRAMOVOX_AU_BUNDLE/Contents/MacOS/GramoVox"
+          if [ ! -f "$binary" ]; then
+            contents="$(find "$GRAMOVOX_AU_BUNDLE" -maxdepth 5 -print | tr '\n' ';')"
+            echo "::error title=AU executable missing::$contents"
+            exit 1
+          fi
+          info="$(lipo -info "$binary" 2>&1)"
+          echo "$info"
+          set +e
+          result="$(lipo -verify_arch arm64 x86_64 "$binary" 2>&1)"
+          status=$?
+          set -e
+          if [ "$status" -ne 0 ]; then
+            echo "::error title=AU is not universal::$info; $result"
+            exit "$status"
+          fi
       - name: Sign universal Audio Unit
         run: |
           set -euxo pipefail
