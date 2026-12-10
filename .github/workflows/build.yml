@@ -123,11 +123,17 @@ jobs:
           destination="/Library/Audio/Plug-Ins/Components/GramoVox.component"
           sudo mkdir -p "$(dirname "$destination")"
           sudo ditto "$GRAMOVOX_AU_BUNDLE" "$destination"
+          sudo killall -9 AudioComponentRegistrar || true
           registered_components="$(auval -a 2>&1 || true)"
           matching_component="$(printf '%s\n' "$registered_components" | grep -F 'GmVx' || true)"
           if [ -z "$matching_component" ]; then
-            component_metadata="$(/usr/libexec/PlistBuddy -c 'Print :AudioComponents:0' "$destination/Contents/Info.plist" 2>&1 | tr '\n' ';' || true)"
-            echo "::error title=AU not registered::auval -a did not list GmVx. Metadata: $component_metadata"
+            plist="$destination/Contents/Info.plist"
+            component_metadata="$(/usr/libexec/PlistBuddy -c 'Print :AudioComponents:0' "$plist" 2>&1 | tr '\n' ';' || true)"
+            bundle_metadata="$(for key in CFBundleExecutable CFBundleIdentifier CFBundlePackageType; do printf '%s=' "$key"; /usr/libexec/PlistBuddy -c "Print :$key" "$plist" 2>&1; done | tr '\n' ';' || true)"
+            binary_info="$(file "$destination/Contents/MacOS/GramoVox" 2>&1)"
+            signature="$(codesign --verify --deep --strict --verbose=2 "$destination" 2>&1 || true)"
+            registrar_log="$(log show --last 3m --style compact --predicate 'process == "AudioComponentRegistrar"' 2>&1 | tail -n 8 | tr '\n' ';' || true)"
+            echo "::error title=AU not registered::auval -a did not list GmVx. Metadata: $component_metadata; Bundle: $bundle_metadata; Binary: $binary_info; Signature: $signature; Registrar: $registrar_log"
             exit 1
           fi
           echo "Registered Audio Unit: $matching_component"
