@@ -50,19 +50,44 @@ jobs:
           ctest --test-dir build -C Release --output-on-failure
       - name: Build universal Audio Unit
         run: cmake --build build --config Release --target GramoVox_AU --parallel 2
-      - name: Validate AU and archive bundle
+      - name: Locate universal Audio Unit
         run: |
-          set -euo pipefail
+          set -euxo pipefail
           bundle="$(find build -type d -name GramoVox.component -print -quit)"
           test -n "$bundle"
+          echo "GRAMOVOX_AU_BUNDLE=$bundle" >> "$GITHUB_ENV"
+          test -f "$bundle/Contents/MacOS/GramoVox"
+          plutil -lint "$bundle/Contents/Info.plist"
+          lipo -info "$bundle/Contents/MacOS/GramoVox"
           lipo -verify_arch arm64 x86_64 "$bundle/Contents/MacOS/GramoVox"
-          codesign --force --sign - "$bundle"
-          mkdir -p "$HOME/Library/Audio/Plug-Ins/Components"
-          ditto "$bundle" "$HOME/Library/Audio/Plug-Ins/Components/GramoVox.component"
-          auval -v aufx GmVx DaPr
-          ditto -c -k --sequesterRsrc --keepParent "$bundle" GramoVox-AU-macOS-Universal.zip
-      - uses: actions/upload-artifact@v4
+      - name: Sign universal Audio Unit
+        run: |
+          set -euxo pipefail
+          codesign --force --sign - "$GRAMOVOX_AU_BUNDLE"
+      - name: Archive universal Audio Unit
+        run: |
+          set -euxo pipefail
+          ditto -c -k --sequesterRsrc --keepParent "$GRAMOVOX_AU_BUNDLE" GramoVox-AU-macOS-Universal.zip
+      - name: Upload AU artifact
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
           name: GramoVox-AU-macOS-Universal
           path: GramoVox-AU-macOS-Universal.zip
-          if-no-files-found: error
+          if-no-files-found: ignore
+      - name: Install and validate AU
+        run: |
+          set -euo pipefail
+          destination="$HOME/Library/Audio/Plug-Ins/Components/GramoVox.component"
+          mkdir -p "$(dirname "$destination")"
+          ditto "$GRAMOVOX_AU_BUNDLE" "$destination"
+          set +e
+          validation_output="$(auval -v aufx GmVx DaPr 2>&1)"
+          validation_status=$?
+          set -e
+          printf '%s\n' "$validation_output"
+          if [ "$validation_status" -ne 0 ]; then
+            summary="$(printf '%s\n' "$validation_output" | tail -n 12 | tr '\n' ' ' | cut -c1-1800)"
+            echo "::error title=AU validation failed::$summary"
+            exit "$validation_status"
+          fi
