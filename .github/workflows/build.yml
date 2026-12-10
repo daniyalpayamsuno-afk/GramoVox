@@ -120,9 +120,17 @@ jobs:
       - name: Install and validate AU
         run: |
           set -euo pipefail
-          destination="$HOME/Library/Audio/Plug-Ins/Components/GramoVox.component"
-          mkdir -p "$(dirname "$destination")"
-          ditto "$GRAMOVOX_AU_BUNDLE" "$destination"
+          destination="/Library/Audio/Plug-Ins/Components/GramoVox.component"
+          sudo mkdir -p "$(dirname "$destination")"
+          sudo ditto "$GRAMOVOX_AU_BUNDLE" "$destination"
+          registered_components="$(auval -a 2>&1 || true)"
+          matching_component="$(printf '%s\n' "$registered_components" | grep -F 'GmVx' || true)"
+          if [ -z "$matching_component" ]; then
+            component_metadata="$(/usr/libexec/PlistBuddy -c 'Print :AudioComponents:0' "$destination/Contents/Info.plist" 2>&1 | tr '\n' ';' || true)"
+            echo "::error title=AU not registered::auval -a did not list GmVx. Metadata: $component_metadata"
+            exit 1
+          fi
+          echo "Registered Audio Unit: $matching_component"
           set +e
           validation_output="$(auval -v aufx GmVx DaPr 2>&1)"
           validation_status=$?
